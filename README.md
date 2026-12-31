@@ -1,4 +1,8 @@
-# GovOS
+# Halos
+
+Halos is the operating system for taking part in the research, development and operation of the Institute's software. Its interface centres on rings of information and options.
+
+This repository was named GovOS until 2026-12-17.
 
 ## License
 
@@ -6,4 +10,4 @@ Licensed under the [GNU Affero General Public License, version 3 only](LICENSE) 
 
 Each source file added here should carry the line `SPDX-License-Identifier: AGPL-3.0-only`.
 
-The version at commit [`7125dd3`](https://github.com/NTARI-RAND/GovOS/tree/7125dd3) held only the text of the GNU General Public License v3.0 and no other work.
+The version at commit [`7125dd3`](https://github.com/NTARI-RAND/Halos/tree/7125dd3) held only the text of the GNU General Public License v3.0 and no other work.
